@@ -4,6 +4,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="Content-Security-Policy" 
+      content="script-src 'self' https://cdn.jsdelivr.net;">
     <title>Poppr Menu</title>
     <link rel="stylesheet" href="style.css">
 </head>
@@ -59,6 +61,15 @@
     </div>
 
     <section class="hero"></section>
+
+    <script type="importmap">
+        {
+        "imports": {
+            "gsap": "https://cdn.jsdelivr.net/npm/gsap@3.12.5/index.js",
+            "gsap/SplitText": "https://cdn.jsdelivr.net/npm/gsap@3.12.5/SplitText.js"
+        }
+        }
+    </script>
     <script type="module" src="/script.js"></script>
 </body>
 
